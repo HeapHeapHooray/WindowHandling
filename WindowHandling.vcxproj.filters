@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="src\system\Win32System.cpp" />
+    <ClCompile Include="src\graphics\Capture\Win32WindowCapturer.cpp" />
+    <ClCompile Include="src\graphics\Contexts\Win32OpenGLContext.cpp" />
+    <ClCompile Include="src\graphics\GUI\Backgrounds\Win32BitmapBackground.cpp" />
+    <ClCompile Include="src\graphics\GUI\Backgrounds\Win32ColorBackground.cpp" />
+    <ClCompile Include="src\graphics\GUI\Button.cpp" />
+    <ClCompile Include="src\graphics\GUI\Win32BaseWindow.cpp" />
+    <ClCompile Include="src\graphics\GUI\Window.cpp" />
+    <ClCompile Include="src\graphics\Win32Screen.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\system\Commons\native_commons.h" />
+    <ClInclude Include="src\system\System.h" />
+    <ClInclude Include="src\graphics\Capture\WindowCapturer.h" />
+    <ClInclude Include="src\graphics\Commons\common_types.h" />
+    <ClInclude Include="src\graphics\Contexts\OpenGLContext.h" />
+    <ClInclude Include="src\graphics\Drawing\DirectDraw.h" />
+    <ClInclude Include="src\graphics\Drawing\DrawScreen.h" />
+    <ClInclude Include="src\graphics\GUI\Backgrounds\Background.h" />
+    <ClInclude Include="src\graphics\GUI\Backgrounds\BitmapBackground.h" />
+    <ClInclude Include="src\graphics\GUI\Backgrounds\ColorBackground.h" />
+    <ClInclude Include="src\graphics\GUI\BaseWindow.h" />
+    <ClInclude Include="src\graphics\GUI\Button.h" />
+    <ClInclude Include="src\graphics\GUI\Window.h" />
+    <ClInclude Include="src\graphics\Display.h" />
+    <ClInclude Include="src\graphics\Screen.h" />
+  </ItemGroup>
+</Project>

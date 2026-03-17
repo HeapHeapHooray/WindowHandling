@@ -1,0 +1,7 @@
+﻿  main.cpp
+c:\users\usuario\documents\visual studio 2015\projects\windowhandling\windowhandling\src\graphics\gui\basewindow.h(264): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+c:\users\usuario\documents\visual studio 2015\projects\windowhandling\windowhandling\src\graphics\display.h(101): warning C4244: '=': conversion from 'float' to 'unsigned int', possible loss of data
+c:\users\usuario\documents\visual studio 2015\projects\windowhandling\windowhandling\src\graphics\display.h(102): warning C4244: '=': conversion from 'float' to 'unsigned int', possible loss of data
+c:\users\usuario\documents\visual studio 2015\projects\windowhandling\windowhandling\src\graphics\screen.h(12): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+c:\users\usuario\documents\visual studio 2015\projects\windowhandling\windowhandling\main.cpp(60): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  WindowHandling.vcxproj -> C:\Users\Usuario\documents\visual studio 2015\Projects\WindowHandling\WindowHandling\\bin\Win32\x86\Debug\WindowHandling.exe
